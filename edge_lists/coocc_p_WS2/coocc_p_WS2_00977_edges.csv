@@ -1,0 +1,16 @@
+source,target
+busy,i
+busy,pump
+car,fuel
+car,petrol
+car,stop
+diesel,fuel
+diesel,need
+i,need
+i,station
+i,stop
+i,wait
+it,long
+long,time
+petrol,station
+time,wait

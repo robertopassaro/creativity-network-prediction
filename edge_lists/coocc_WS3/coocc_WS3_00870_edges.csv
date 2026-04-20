@@ -1,0 +1,14 @@
+source,target
+car,miss
+car,payment
+delivery,exist
+delivery,job
+exist,job
+feel,gloom
+house,people
+house,tip
+miss,payment
+miss,people
+miss,tip
+payment,tip
+people,tip

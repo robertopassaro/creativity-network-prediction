@@ -1,0 +1,17 @@
+source,target
+behead,decide
+behead,donor
+beheading,ceremony
+beheading,king
+ceremony,donor
+comply,people
+decide,king
+donor,king
+donor,organ
+empire,king
+empire,set
+king,year
+new,rule
+new,set
+organ,rule
+people,rule

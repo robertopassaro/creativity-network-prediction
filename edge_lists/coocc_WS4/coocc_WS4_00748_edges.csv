@@ -1,0 +1,16 @@
+source,target
+agent,certainly
+agent,stealth
+baffle,crime
+baffle,solve
+business,good
+business,know
+certainly,stealth
+crime,solve
+detect,observation
+detect,simple
+detect,statement
+good,know
+observation,simple
+observation,statement
+simple,statement

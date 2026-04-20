@@ -1,0 +1,17 @@
+source,target
+apply,day
+apply,loan
+bank,loan
+bank,month
+bank,statement
+detect,spend
+detect,stealth
+eye,like
+eye,purchase
+feel,like
+information,personal
+lot,personal
+lot,statement
+money,spend
+stealth,use
+try,use

@@ -1,0 +1,17 @@
+source,target
+country,depend
+country,life
+detect,stick
+force,special
+force,team
+imperative,know
+imperative,silent
+important,mission
+important,statement
+know,team
+leader,statement
+life,mission
+mission,special
+mission,stealth
+plan,stick
+secret,stealth

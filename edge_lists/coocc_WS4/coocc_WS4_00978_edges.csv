@@ -1,0 +1,14 @@
+source,target
+letter,mother
+letter,need
+letter,send
+letter,stamp
+mother,send
+mother,stamp
+mother,week
+mother,write
+nancy,store
+need,send
+need,stamp
+send,stamp
+week,write

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Large generated outputs (regenerable by running the pipeline)
+regression_cv_results/
+results/regression_cv_results/

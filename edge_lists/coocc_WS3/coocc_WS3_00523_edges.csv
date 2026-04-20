@@ -1,0 +1,17 @@
+source,target
+depressed,incident
+depressed,send
+eagerly,expect
+eagerly,reply
+expect,reply
+incident,letter
+incident,send
+letter,person
+letter,return
+letter,send
+letter,stamp
+letter,wife
+person,send
+return,stamp
+send,stamp
+send,wife

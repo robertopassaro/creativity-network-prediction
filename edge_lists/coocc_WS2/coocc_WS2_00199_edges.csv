@@ -1,0 +1,13 @@
+source,target
+comply,pope
+comply,refusal
+decision,empire
+decision,life
+donate,organ
+donate,want
+empire,organ
+injunction,lead
+injunction,pope
+lead,renewal
+life,refusal
+renewal,war

@@ -1,0 +1,12 @@
+source,target
+corner,friend
+corner,stealth
+detect,way
+friend,see
+friend,sneaki
+go,scare
+plan,solid
+plan,way
+silent,stealth
+sneaki,statement
+statement,want

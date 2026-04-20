@@ -1,0 +1,8 @@
+dataset,mean_mae
+TFMN,0.581
+coocc_p_ws2,0.5885
+coocc_p_ws3,0.5885999999999999
+coocc_p_ws4,0.5891
+coocc_ws2,0.5904999999999999
+coocc_ws4,0.5915
+coocc_ws3,0.5917

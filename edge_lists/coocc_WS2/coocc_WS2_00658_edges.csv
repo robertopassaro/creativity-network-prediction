@@ -1,0 +1,17 @@
+source,target
+choice,people
+choice,sane
+decide,embark
+different,road
+different,want
+embark,week
+long,road
+long,trip
+long,week
+long,year
+man,want
+road,trip
+sane,year
+trip,week
+trip,year
+want,year

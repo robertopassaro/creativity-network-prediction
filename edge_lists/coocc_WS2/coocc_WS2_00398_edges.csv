@@ -1,0 +1,13 @@
+source,target
+afford,point
+afford,thing
+compound,swarm
+continue,creep
+creep,hallway
+detect,guard
+guard,point
+heart,intercom
+heart,jump
+intercom,statement
+mission,option
+option,stealth

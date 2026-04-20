@@ -1,0 +1,14 @@
+source,target
+choose,pump
+choose,regular
+diesel,regular
+fill,tank
+go,merry
+go,tank
+large,run
+large,truck
+man,truck
+merry,way
+petrol,stop
+regular,run
+stop,truck

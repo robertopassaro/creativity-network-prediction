@@ -1,0 +1,15 @@
+source,target
+cashier,demand
+come,pay
+come,paycheck
+come,payment
+customer,say
+demand,payment
+exist,gloom
+exist,policy
+exist,prevent
+gloom,wipe
+policy,say
+prevent,theft
+say,understand
+understand,wipe

@@ -1,0 +1,16 @@
+source,target
+busy,pump
+diesel,pump
+drive,long
+fill,station
+free,moment
+free,pump
+little,long
+little,wait
+long,petrol
+nearly,stop
+nearly,tank
+open,pump
+petrol,pump
+petrol,station
+petrol,stop

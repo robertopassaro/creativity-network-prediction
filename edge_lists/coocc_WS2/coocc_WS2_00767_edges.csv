@@ -1,0 +1,17 @@
+source,target
+attendant,fill
+attendant,pay
+car,fill
+car,notice
+car,turn
+change,diesel
+decide,diesel
+decide,station
+home,near
+john,soon
+john,turn
+near,pump
+need,notice
+need,petrol
+pull,station
+pump,tank

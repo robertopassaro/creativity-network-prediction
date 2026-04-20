@@ -1,0 +1,17 @@
+source,target
+ask,work
+bleeding,internal
+building,state
+cauterize,organ
+cauterize,stop
+comply,say
+empire,say
+empire,state
+explain,procedure
+explain,surgeon
+internal,stop
+nod,patient
+nod,say
+organ,say
+patient,procedure
+say,work

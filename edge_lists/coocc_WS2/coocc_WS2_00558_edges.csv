@@ -1,0 +1,17 @@
+source,target
+buy,decide
+buy,stamp
+decide,person
+explain,hand
+explain,new
+letter,notice
+letter,receive
+lose,send
+lose,transit
+mail,man
+man,receive
+miss,notice
+new,version
+require,stamp
+spot,stamp
+stamp,version

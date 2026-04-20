@@ -1,0 +1,14 @@
+source,target
+air,death
+army,kill
+army,king
+bridge,stealth
+bridge,walk
+death,lead
+death,mountain
+death,stench
+detect,stench
+kill,statement
+know,wrong
+lead,step
+step,wrong

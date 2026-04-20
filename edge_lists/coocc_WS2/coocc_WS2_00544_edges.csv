@@ -1,0 +1,10 @@
+source,target
+approval,headquarter
+draft,letter
+draft,send
+give,letter
+give,stamp
+headquarter,send
+hold,meeting
+meeting,proposal
+proposal,stamp

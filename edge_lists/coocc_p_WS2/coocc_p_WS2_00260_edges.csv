@@ -1,0 +1,17 @@
+source,target
+ant,belief
+ant,faith
+ant,know
+ant,like
+ant,sang
+ant,work
+belief,it
+faith,work
+fast,work
+hard,mound
+hard,work
+it,know
+it,sing
+it,work
+like,sing
+sing,work

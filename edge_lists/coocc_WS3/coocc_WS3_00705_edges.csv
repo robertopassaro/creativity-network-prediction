@@ -1,0 +1,14 @@
+source,target
+letter,send
+letter,stamp
+letter,tomorrow
+need,stamp
+need,value
+office,open
+office,post
+office,time
+open,post
+open,time
+send,stamp
+send,tomorrow
+stamp,value

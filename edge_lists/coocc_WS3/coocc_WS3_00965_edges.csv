@@ -1,0 +1,17 @@
+source,target
+approach,close
+approach,detect
+approach,footstep
+breath,freedom
+breath,worried
+capture,close
+close,footstep
+detect,footstep
+enemy,line
+enemy,statement
+enemy,stealth
+freedom,worried
+line,stealth
+statement,stealth
+statement,write
+stealth,write

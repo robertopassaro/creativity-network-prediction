@@ -1,0 +1,14 @@
+source,target
+act,announce
+act,donate
+act,family
+announce,empire
+citizen,comply
+consequence,they
+country,empire
+country,neighbor
+donate,family
+donate,organ
+life,save
+my,neighbor
+organ,save

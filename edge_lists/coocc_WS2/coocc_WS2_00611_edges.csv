@@ -1,0 +1,16 @@
+source,target
+apply,bank
+ask,look
+bank,exist
+exist,payment
+explain,payment
+friend,give
+friend,tell
+give,money
+gloom,look
+immediately,money
+money,need
+money,solve
+official,tell
+problem,solve
+tell,year

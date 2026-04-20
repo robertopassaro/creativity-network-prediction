@@ -1,0 +1,16 @@
+source,target
+I,decide
+I,embark
+I,it
+I,travel
+I,week
+I,world
+I,year
+decide,it
+decide,week
+embark,journey
+embark,year
+it,week
+journey,travel
+legendary,travel
+travel,world

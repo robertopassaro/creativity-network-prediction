@@ -1,0 +1,12 @@
+source,target
+away,embark
+away,journey
+away,week
+cruise,parent
+cruise,plan
+cruise,year
+embark,journey
+embark,week
+excited,vacation
+parent,plan
+plan,year

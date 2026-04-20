@@ -1,0 +1,17 @@
+source,target
+allow,beautifully
+allow,belief
+allow,sing
+beautifully,sing
+belief,sing
+choir,church
+choir,immense
+church,faith
+church,immense
+coordinated,ensemble
+coordinated,impressive
+ensemble,impressive
+faith,immense
+faith,lord
+immense,lord
+pastor,pleased

@@ -1,0 +1,15 @@
+source,target
+cancel,cruise
+cancel,embark
+cancel,storm
+cancel,year
+cause,cruise
+cause,storm
+cruise,set
+cruise,storm
+cruise,week
+decision,understand
+disappoint,passenger
+disappoint,understand
+embark,set
+path,storm

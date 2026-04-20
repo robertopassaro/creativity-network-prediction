@@ -1,0 +1,13 @@
+source,target
+bit,stealth
+call,office
+come,mail
+come,statement
+detect,late
+envelope,open
+late,open
+living,room
+living,wife
+past,slip
+past,wife
+slip,stealth

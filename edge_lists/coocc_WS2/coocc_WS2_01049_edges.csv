@@ -1,0 +1,17 @@
+source,target
+able,detect
+able,maid
+decide,end
+decide,pay
+detection,zone
+maid,meter
+meter,nonetheless
+non,park
+non,parking
+park,stealth
+parking,ticket
+parking,try
+parking,zone
+pay,ticket
+statement,ticket
+stealth,think

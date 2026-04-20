@@ -1,0 +1,10 @@
+source,target
+century,date
+century,empire
+civilian,comply
+civilian,end
+comply,end
+consequence,face
+date,empire
+date,origin
+empire,origin

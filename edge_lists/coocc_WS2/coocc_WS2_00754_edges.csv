@@ -1,0 +1,10 @@
+source,target
+communicate,day
+communicate,parent
+day,olden
+letter,stamp
+letter,write
+office,post
+parent,write
+post,send
+send,stamp

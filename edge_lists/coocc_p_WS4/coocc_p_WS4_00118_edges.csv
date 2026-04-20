@@ -1,0 +1,16 @@
+source,target
+detect,like
+detect,order
+detect,stealth
+enter,like
+enter,place
+enter,stealth
+enter,we
+like,order
+like,place
+like,stealth
+order,place
+order,stealth
+place,stealth
+place,we
+stealth,we

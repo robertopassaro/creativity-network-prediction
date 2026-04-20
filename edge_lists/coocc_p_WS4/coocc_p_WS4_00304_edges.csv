@@ -1,0 +1,14 @@
+source,target
+century,date
+century,empire
+century,origin
+civilian,comply
+civilian,end
+comply,end
+consequence,face
+consequence,they
+date,empire
+date,origin
+empire,origin
+face,they
+it,life

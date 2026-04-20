@@ -1,0 +1,16 @@
+source,target
+affair,husband
+affair,woman
+apply,divorce
+behavior,fail
+behavior,kill
+detect,husband
+detect,stealth
+disloyalty,husband
+divorce,husband
+divorce,statement
+husband,loyal
+husband,state
+kill,try
+state,statement
+stealth,wife

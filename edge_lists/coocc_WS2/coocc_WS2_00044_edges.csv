@@ -1,0 +1,15 @@
+source,target
+admire,l
+bank,employee
+bank,loan
+bank,pay
+call,employee
+call,speak
+fail,pay
+forget,pay
+get,gloom
+gloom,word
+harshly,speak
+loan,pay
+month,week
+payment,week

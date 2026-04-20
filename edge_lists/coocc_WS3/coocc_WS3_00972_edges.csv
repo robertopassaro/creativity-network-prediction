@@ -1,0 +1,15 @@
+source,target
+alien,decide
+alien,lie
+alien,planet
+alien,want
+ask,statement
+ask,witness
+decide,lie
+detect,origin
+detect,planet
+detect,want
+lie,planet
+origin,planet
+planet,want
+statement,witness

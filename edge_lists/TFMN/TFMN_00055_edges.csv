@@ -1,0 +1,48 @@
+source,target
+building,hang
+building,publi
+building,ride
+building,they
+city,find
+city,hang
+city,they
+city,you
+come,mayor
+come,statement
+come,straight
+detect,find
+detect,go away
+detect,mayor
+detect,police
+detect,sneakiness
+detect,stealth
+detect,they
+find,hang
+find,they
+find,you
+go away,mayor
+go away,police
+go away,stealth
+go away,they
+hang,ride
+hang,they
+hang,you
+headline,paper
+headline,read
+manhattan,sloth
+manhattan,today
+mayor,police
+mayor,statement
+mayor,straight
+paper,read
+paper,sloth
+paper,today
+police,stealth
+police,they
+publi,ride
+sloth,sneakiness
+sloth,stealth
+sloth,today
+sneakiness,stealth
+statement,straight
+they,you

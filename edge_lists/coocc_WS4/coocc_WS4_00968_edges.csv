@@ -1,0 +1,14 @@
+source,target
+ascend,butterfly
+ascend,light
+ascend,transcedant
+butterfly,light
+butterfly,transcedant
+day,gloom
+exist,know
+exist,want
+know,late
+know,payment
+know,want
+late,payment
+light,transcedant

@@ -1,0 +1,13 @@
+source,target
+car,newyork
+diesel,fill
+diesel,finish
+diesel,time
+fill,help
+fill,station
+find,petrol
+finish,search
+help,pump
+newyork,travel
+petrol,search
+petrol,station

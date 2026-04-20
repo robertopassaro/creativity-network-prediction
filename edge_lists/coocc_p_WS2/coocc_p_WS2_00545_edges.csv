@@ -1,0 +1,14 @@
+source,target
+act,manager
+act,stealth
+ask,i
+ask,write
+call,meeting
+carry,detect
+carry,meeting
+detect,manager
+my,statement
+my,work
+place,stealth
+place,work
+statement,write

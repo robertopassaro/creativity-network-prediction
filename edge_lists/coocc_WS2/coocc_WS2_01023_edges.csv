@@ -1,0 +1,17 @@
+source,target
+ask,sarah
+ask,sing
+award,ceremony
+award,sing
+belief,sing
+belief,song
+ceremony,end
+end,singe
+express,faith
+express,friend
+faith,talent
+friend,nervous
+perfect,sing
+sarah,unsure
+sing,song
+song,unsure

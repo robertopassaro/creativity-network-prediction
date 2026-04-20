@@ -1,0 +1,17 @@
+source,target
+car,diesel
+car,petrol
+car,pump
+diesel,fill
+diesel,high
+diesel,petrol
+diesel,price
+diesel,pump
+fill,go
+fill,petrol
+fill,pump
+go,pump
+high,petrol
+high,price
+petrol,price
+petrol,pump

@@ -1,0 +1,17 @@
+source,target
+boss,payment
+boss,week
+break,gloomy
+break,pay
+break,tool
+company,loss
+company,take
+company,usually
+exist,want
+gloomy,pay
+gloomy,tool
+loss,take
+loss,usually
+pay,tool
+payment,week
+take,usually

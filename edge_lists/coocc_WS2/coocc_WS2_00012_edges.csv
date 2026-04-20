@@ -1,0 +1,17 @@
+source,target
+envelope,item
+envelope,pick
+envelope,realize
+go,home
+go,office
+go,post
+home,see
+letter,send
+letter,week
+need,send
+office,post
+office,stamp
+office,supply
+pick,store
+see,stamp
+store,supply

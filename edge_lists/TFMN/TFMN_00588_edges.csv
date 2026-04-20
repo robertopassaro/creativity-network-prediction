@@ -1,0 +1,17 @@
+source,target
+I,disembark
+I,sleep
+I,tired
+I,wait
+I,want
+I,week
+big,disembark
+big,project
+disembark,project
+disembark,want
+exhausting,year
+project,want
+sleep,tired
+sleep,week
+tired,week
+wait,week

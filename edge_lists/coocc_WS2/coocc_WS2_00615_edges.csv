@@ -1,0 +1,15 @@
+source,target
+clue,statement
+come,police
+come,research
+describe,rob
+describe,statement
+detect,group
+detect,statement
+group,rob
+house,neighbor
+house,rob
+neighbor,rob
+research,write
+statement,stealth
+stealth,write

@@ -1,0 +1,13 @@
+source,target
+city,unrest
+day,it
+day,pump
+day,restore
+day,station
+flee,live
+flee,suburb
+flee,unrest
+it,pump
+it,restore
+petrol,station
+pump,restore

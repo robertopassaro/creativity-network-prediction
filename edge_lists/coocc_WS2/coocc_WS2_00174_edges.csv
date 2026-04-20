@@ -1,0 +1,17 @@
+source,target
+appear,court
+behavior,illegal
+behavior,kind
+behavior,see
+believe,kind
+court,statement
+detect,illegal
+detect,job
+eye,private
+find,info
+info,statement
+method,stealth
+method,track
+stealth,use
+subject,track
+subject,watch

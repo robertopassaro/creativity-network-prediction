@@ -1,0 +1,14 @@
+source,target
+ahead,task
+car,diesel
+car,fuel
+car,start
+drive,long
+drive,petrol
+fuel,need
+fuel,pump
+go,pump
+long,start
+new,ready
+petrol,station
+ready,task

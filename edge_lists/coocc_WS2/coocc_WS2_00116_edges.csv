@@ -1,0 +1,15 @@
+source,target
+bad,job
+clean,service
+delivery,driving
+delivery,product
+diesel,maintain
+diesel,pump
+driving,truck
+important,petrol
+important,truck
+job,maintain
+job,stop
+need,service
+stop,truck
+truck,work

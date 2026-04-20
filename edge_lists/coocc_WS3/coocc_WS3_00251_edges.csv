@@ -1,0 +1,17 @@
+source,target
+address,clue
+address,statement
+address,stealth
+clue,statement
+come,investigate
+come,office
+come,police
+culprit,detect
+get,statement
+get,stealth
+investigate,office
+investigate,police
+office,rob
+office,week
+rob,week
+statement,stealth

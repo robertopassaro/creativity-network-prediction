@@ -1,0 +1,15 @@
+source,target
+deposit,payment
+deposit,refund
+exist,payment
+formality,lot
+formality,payment
+graduate,request
+letter,reject
+letter,tell
+lot,tell
+management,refund
+management,request
+payment,superior
+payment,wil
+reject,superior

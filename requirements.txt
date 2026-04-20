@@ -1,0 +1,16 @@
+pandas
+numpy
+tqdm
+openpyxl
+networkx
+matplotlib
+spacy
+nltk
+emoatlas
+SpreadPy
+scikit-learn
+shap
+xgboost
+joblib
+scipy
+statsmodels

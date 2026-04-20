@@ -1,0 +1,15 @@
+source,target
+buy,lunch
+buy,stamp
+forget,stamp
+letter,mail
+letter,send
+letter,stamp
+letter,today
+lunch,office
+mail,return
+mail,today
+mail,week
+need,send
+office,post
+return,week

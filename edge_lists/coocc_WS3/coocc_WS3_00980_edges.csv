@@ -1,0 +1,13 @@
+source,target
+busy,get
+busy,ready
+busy,week
+embark,europe
+embark,journey
+embark,woman
+europe,journey
+forward,look
+get,ready
+get,week
+go,year
+journey,woman

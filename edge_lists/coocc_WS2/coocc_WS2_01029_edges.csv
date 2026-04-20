@@ -1,0 +1,14 @@
+source,target
+adventure,begin
+adventure,complete
+adventure,new
+adventure,year
+aim,visit
+begin,excited
+complete,go
+embark,new
+embark,year
+end,year
+new,state
+new,visit
+state,week

@@ -1,0 +1,11 @@
+source,target
+address,clue
+address,statement
+come,investigate
+come,police
+culprit,detect
+get,stealth
+investigate,office
+office,rob
+office,week
+statement,stealth

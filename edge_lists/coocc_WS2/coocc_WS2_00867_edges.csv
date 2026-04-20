@@ -1,0 +1,14 @@
+source,target
+catch,hang
+catch,rabbit
+child,decide
+child,stealth
+decide,hunt
+den,detect
+den,near
+garden,leave
+hang,tree
+house,near
+hunt,rabbit
+leave,rabbit
+rabbit,statement

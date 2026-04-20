@@ -1,0 +1,13 @@
+source,target
+centipede,fast
+cheetah,fast
+counter,hop
+counter,kitchen
+curtain,window
+detect,kitchen
+detect,kitten
+hop,window
+jump,kitchen
+jump,stealth
+kitchen,owner
+kitten,little

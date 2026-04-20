@@ -1,0 +1,17 @@
+source,target
+home,special
+home,stamp
+letter,send
+letter,special
+letter,stamp
+letter,travel
+love,time
+love,travel
+mistake,send
+mistake,soecuak
+send,soecuak
+send,special
+send,time
+send,travel
+special,stamp
+time,travel

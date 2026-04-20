@@ -1,0 +1,17 @@
+source,target
+abdomen,painful
+cancer,colon
+cancer,diagonize
+colon,diagonize
+feel,unwell
+feel,week
+feel,wife
+organ,problem
+organ,scan
+organ,take
+problem,scan
+problem,take
+scan,take
+unwell,week
+unwell,wife
+week,wife
