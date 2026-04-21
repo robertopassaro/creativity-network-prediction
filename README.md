@@ -1,6 +1,8 @@
 # How to predict creativity ratings from written narratives
 ### A comparison of co-occurrence and textual forma mentis networks
 
+**Paper:** https://arxiv.org/abs/2601.07327
+
 This repository implements a reproducible pipeline to build semantic networks from short creative texts and relate network-derived features to human creativity ratings. The workflow computes emotion features, constructs multiple network representations per story (TFMN and co-occurrence variants), extracts structural and spreading-activation measures, and runs cross-validated regression models with SHAP explainability and permutation baselines.
 
 ---
